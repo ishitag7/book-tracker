@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/book-tracker/static/css/main.588b542e.css",
+    "main.js": "/book-tracker/static/js/main.385f55ae.js",
+    "static/js/453.4547da83.chunk.js": "/book-tracker/static/js/453.4547da83.chunk.js",
+    "index.html": "/book-tracker/index.html",
+    "main.588b542e.css.map": "/book-tracker/static/css/main.588b542e.css.map",
+    "main.385f55ae.js.map": "/book-tracker/static/js/main.385f55ae.js.map",
+    "453.4547da83.chunk.js.map": "/book-tracker/static/js/453.4547da83.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.588b542e.css",
+    "static/js/main.385f55ae.js"
+  ]
+}
